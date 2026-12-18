@@ -16,7 +16,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a **BCA graduate** building my career in **Data Science & Gen AI**. I'm currently pursuing a **PGP in Data Science & Gen AI** at DigiCrome Academy and working as a **Data Science Intern** at Next Hikes IT Solution.
+I'm a **BCA graduate** building my career in **Data Science**. I'm currently pursuing a **PGP in Data Science & Gen AI** at DigiCrome Academy and working as a **Data Science Intern** at Next Hikes IT Solution.
 
 I enjoy the full journey from raw data to a working model: framing the problem, cleaning and exploring the data, engineering features, training and evaluating models, and explaining the results clearly. My software background in Java and full stack development helps me write clean, practical code.
 
