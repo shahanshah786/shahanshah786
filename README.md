@@ -2,7 +2,7 @@
 
 # Hi, I'm Md Shahnshah 👋
 
-### Aspiring Data Scientist | Machine Learning & AI | Python & SQL
+### Data Scientist | Machine Learning & AI 
 
 📍 Noida, India
 
