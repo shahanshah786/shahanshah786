@@ -169,7 +169,7 @@ A Java application to **add, update, delete and look up student records**, cover
 <a href="https://www.linkedin.com/in/mdshahnshah/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="https://github.com/shahanshah786"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 <a href="mailto:mdshahnshah855113@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-<a href="https://wa.me/+917903267211"><img src="<img width="128" height="128" src="https://github.com/user-attachments/assets/38ebd793-5563-4d74-a75d-1a8dc862726b" />
+<a href="https://wa.me/+917903267211"><img src="<img width="128" height="128" src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
 "
 
 <div align="center">
